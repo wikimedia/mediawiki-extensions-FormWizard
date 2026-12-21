@@ -1,10 +1,21 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"formwizard": "فارم وزرڈ",
+	"formwizard-desc": "MediaWiki وچ FormWizard Gadget انسٹال کرݨ اتے ورتݨ دی اجازت ݙیندے۔",
 	"formwizard-dialog-label-cancel": "منسوخ",
 	"formwizard-dialog-label-done": "تھی ڳیا",
-	"formwizard-dialog-label-next": "اڳلا"
+	"formwizard-dialog-label-next": "اڳلا",
+	"special-formwizard-intro": "FormWizard",
+	"special-formwizard-title": "ایہ FormWizard خاص صفحے دا تعارف ہے۔",
+	"formwizard-no-subpage-name-alert": "مہربانی کرکے ساکوں ݙسو جو اپݨے صفحے دا ناں کیا رکھݨا ہے",
+	"formwizard-page-edit-summary": "$1 تے تبدیلی کیتی ڳئی",
+	"formwizard-page-action-complete": "$1 کارروائی پوری تھی ڳئی",
+	"formwizard-parser-function-error": "مہربانی کرکے سیٹ اپ پیرامیٹر چیک کرو",
+	"formwizard-subpage-request-text": "<strong>ذیلی صفحے دا ناں لکھو:</strong>",
+	"formwizard-wrong-config-file-alert": "مہربانی کرکے ترتیب دیاں سیٹنگاں چیک کرو!"
 }
